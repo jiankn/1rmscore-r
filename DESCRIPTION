@@ -1,0 +1,12 @@
+Package: rmscore
+Title: Estimate One-Rep Max from Lifting Sets
+Version: 0.1.0
+Authors@R: person("1RM Score", role = c("aut", "cre"), email = "228515050+jiankn@users.noreply.github.com")
+Description: Estimates one-repetition maxima from completed lifting sets.
+    Summarizes the range and median of seven formulas and supports mixed-unit
+    training data without introducing any package dependencies.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+URL: https://1rmscore.com/, https://github.com/jiankn/1rmscore-r
+BugReports: https://github.com/jiankn/1rmscore-r/issues
